@@ -256,6 +256,32 @@
       ],
       "exercise": "Stitch two wheels with the same number of spokes. Weave the first in one colour. On the second, change colour halfway out by fastening the first thread on the back and bringing the new thread up beside it.",
       "check": "At each spoke, weave on the opposite side from the previous round. The wheel should look round, with covered spokes and a narrow gap before the Aari ring."
+    },
+    {
+      "id": "blanket-stitch-folded-cuff",
+      "title": "Finish a folded cuff with blanket stitch",
+      "goal": "Make an even row of blanket stitches on a folded fabric edge beside an Aari chain border.",
+      "steps": [
+        "On a scrap of firm cotton, mark the finished fold 10 mm from the raw edge and a second line another 8 mm in. While the fabric is framed, stitch the second line with Aari chain stitch and secure it.",
+        "Take the swatch out of the frame. Turn the raw edge under twice by about 5 mm per fold. Press the fold with your fingers and clip it in place.",
+        "Hide the knot between the layers and bring a hand embroidery needle out at one end of the fold. Move about 4 mm along the edge, insert the needle from the back 3 mm inside the fold, and bring it to the front with a loose loop over the edge.",
+        "Pass the needle through the loose loop and pull gently so the loop settles on the fold. Repeat at even intervals, then secure the last loop with a tiny stitch and hide the thread in the fold."
+      ],
+      "exercise": "Finish a 5 cm edge. Mark the first six stitch positions with a ruler, then space the rest by eye and compare the two sections.",
+      "check": "The loops should meet along the fold and the upright stitches should be the same height. Lay the swatch flat and check for puckering."
+    },
+    {
+      "id": "staggered-bugle-bead-band",
+      "title": "Stitch a staggered bugle-bead band",
+      "goal": "Set short tube beads in two offset rows between Aari chain borders for a narrow cuff accent.",
+      "steps": [
+        "Frame firm cotton and mark two parallel lines about 10 mm apart. Stitch an Aari chain along each line, then draw two lighter guides between them.",
+        "On the first inner guide, mark bead centres one bead length plus about 1 mm apart. On the second guide, place each mark halfway between two marks in the first row.",
+        "With a fine beading needle and beading thread, come up at one end of the first bead position. Pick up a smooth-ended tube bead and take the needle down at the other end. Bring it back up at the same starting point and pass through the bead again if its hole allows.",
+        "Finish the first row, then stitch the second row with the same method. Keep the beads parallel and fasten the thread on the back of the fabric."
+      ],
+      "exercise": "Make a short band with five beads in the first row and four in the second. Use a second colour for the offset row so you can see the gaps it lines up with.",
+      "check": "Each bead in the second row should sit opposite a gap in the first. Check that the beads lie flat and leave a narrow space beside both chain borders."
     }
   ],
   "ta": [
@@ -515,6 +541,32 @@
       ],
       "exercise": "தலா ஐந்து கதிர்கள் கொண்ட இரண்டு சக்கரங்களைப் பின்னுங்கள். முதலாவதற்கு ஒரே நிறத்தைப் பயன்படுத்துங்கள். இரண்டாவதில் பாதி பின்னியதும் முதல் நூலைப் பின்புறத்தில் பிடித்து, அதற்கு அருகில் புதிய நிற நூலை மேலே எடுத்து தொடருங்கள்.",
       "check": "ஒவ்வொரு சுற்றிலும் ஒவ்வொரு கதிரில் நூல் செல்லும் பக்கம் மாற வேண்டும். சக்கரம் வட்டமாக இருக்க வேண்டும். கதிர்கள் மறைந்து, ஆரி வளையத்துக்கு முன் சிறு இடைவெளி இருப்பதை உறுதி செய்யுங்கள்."
+    },
+    {
+      "id": "blanket-stitch-folded-cuff",
+      "title": "மடித்த ரவிக்கைக் கை ஓரத்தைப் போர்வைத் தையலால் முடித்தல்",
+      "goal": "ஆரி சங்கிலிக் கரைக்கு அருகே மடித்த துணி ஓரத்தில் சம இடைவெளியில் போர்வைத் தையல் போடுங்கள்.",
+      "steps": [
+        "உறுதியான பருத்தித் துண்டில் வெட்டிய விளிம்பிலிருந்து 10 மி.மீ. தள்ளி இறுதி மடிப்புக் கோட்டைக் குறியுங்கள். அதற்கு உள்ளே மேலும் 8 மி.மீ. தள்ளி இன்னொரு கோட்டைக் குறியுங்கள். துணி சட்டத்தில் இருக்கும்போதே இரண்டாவது கோட்டில் ஆரி சங்கிலித் தையல் போட்டு நூலைப் பிடித்து முடியுங்கள்.",
+        "துணியைச் சட்டத்திலிருந்து எடுங்கள். வெட்டிய விளிம்பை உள்ளே இரண்டு முறை மடியுங்கள். ஒவ்வொரு மடிப்பும் சுமார் 5 மி.மீ. இருக்கட்டும். விரலால் அழுத்தி, கிளிப்பால் மடிப்பைப் பிடியுங்கள்.",
+        "முடிச்சை அடுக்குகளுக்குள் மறைத்து, மடிப்பின் ஒரு முனையில் கைத் தையல் ஊசியை வெளியே எடுங்கள். ஓரத்தில் சுமார் 4 மி.மீ. நகர்ந்து, மடிப்புக்கு உள்ளே 3 மி.மீ. தள்ளிப் பின்புறத்திலிருந்து ஊசியை முன்புறம் எடுங்கள். ஓரத்தின் மேல் ஒரு தளர்ந்த நூல் வளையம் இருக்கட்டும்.",
+        "ஊசியை அந்த வளையத்துக்குள் செலுத்தி, வளையம் மடிப்பில் அமரும் வரை மெதுவாக இழுங்கள். சம இடைவெளியில் தொடருங்கள். கடைசி வளையத்தைச் சிறு தையலால் பிடித்து, நூலை மடிப்புக்குள் மறையுங்கள்."
+      ],
+      "exercise": "5 செ.மீ. நீள ஓரத்தைத் தையுங்கள். முதல் ஆறு தையல் இடங்களை அளவுகோலால் குறியுங்கள். மீதியைப் பார்த்தே சம இடைவெளியில் தைத்து இரு பகுதிகளையும் ஒப்பிடுங்கள்.",
+      "check": "வளையங்கள் மடிப்பின் ஓரத்தில் ஒன்றுடன் ஒன்று இணைய வேண்டும். செங்குத்துத் தையல்கள் ஒரே உயரத்தில் இருக்கட்டும். துணியைத் தட்டையாக வைத்து சுருக்கம் இருக்கிறதா என்று பாருங்கள்."
+    },
+    {
+      "id": "staggered-bugle-bead-band",
+      "title": "குழாய் மணிகளை இடம் மாற்றி இரு வரிசைகளில் தைத்தல்",
+      "goal": "இரு ஆரி சங்கிலிக் கரைகளுக்கிடையில் குறுகிய குழாய் மணிகளை மாற்று இடங்களில் வைத்து ரவிக்கைக் கைப் பட்டை அமைக்கவும்.",
+      "steps": [
+        "உறுதியான பருத்தித் துணியைச் சட்டத்தில் பொருத்தி, 10 மி.மீ. இடைவெளியில் இரண்டு இணைக் கோடுகளை வரையுங்கள். இரு கோடுகளிலும் ஆரி சங்கிலித் தையல் போட்டு, நடுவில் இரண்டு மெல்லிய வழிகாட்டுக் கோடுகளை வரையுங்கள்.",
+        "முதல் உள்கோட்டில் ஒரு மணியின் நீளத்துடன் சுமார் 1 மி.மீ. சேர்த்து சம இடைவெளியில் மணிகளின் நடுப்புள்ளிகளைக் குறியுங்கள். இரண்டாவது கோட்டில் முதல் வரிசையின் அடுத்தடுத்த இரண்டு புள்ளிகளுக்கு நடுவே ஒவ்வொரு புள்ளியையும் குறியுங்கள்.",
+        "மெல்லிய மணி கோக்கும் ஊசியை முதல் மணி அமரும் இடத்தின் ஒரு முனையில் மேலே எடுங்கள். மென்மையான முனைகளுள்ள ஒரு குழாய் மணியைக் கோத்து, மறுமுனையில் ஊசியைக் கீழே செலுத்துங்கள். மணியின் துளை போதுமானதாக இருந்தால், தொடங்கிய இடத்தில் ஊசியை மீண்டும் மேலே எடுத்து அதே மணிக்குள் இன்னொரு முறை செலுத்துங்கள்.",
+        "முதல் வரிசையை முடித்து, இரண்டாவது வரிசையையும் அதே முறையில் தையுங்கள். இரு வரிசை மணிகளும் ஒரே திசையில் படியட்டும். துணியின் பின்புறத்தில் நூலைப் பிடித்து முடியுங்கள்."
+      ],
+      "exercise": "முதல் வரிசையில் ஐந்து மணிகளும் இரண்டாவது வரிசையில் நான்கு மணிகளும் கொண்ட சிறு பட்டையைத் தையுங்கள். இரண்டாவது வரிசைக்கு வேறு நிறத்தைப் பயன்படுத்தி, அது முதல் வரிசையின் இடைவெளிகளைச் சந்திப்பதைப் பாருங்கள்.",
+      "check": "இரண்டாவது வரிசையின் ஒவ்வொரு மணியும் முதல் வரிசையின் ஓர் இடைவெளிக்கு எதிரே இருக்க வேண்டும். மணிகள் தட்டையாகப் படிந்து, இரு சங்கிலிக் கரைகளுக்கும் அருகே சிறு இடைவெளி இருக்கட்டும்."
     }
   ]
 }
