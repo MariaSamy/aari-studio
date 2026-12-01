@@ -282,6 +282,32 @@
       ],
       "exercise": "Make a short band with five beads in the first row and four in the second. Use a second colour for the offset row so you can see the gaps it lines up with.",
       "check": "Each bead in the second row should sit opposite a gap in the first. Check that the beads lie flat and leave a narrow space beside both chain borders."
+    },
+    {
+      "id": "split-stitch-striped-petal",
+      "title": "Fill a striped petal with split stitch",
+      "goal": "Use two colours and short split stitches to fill a blouse petal outlined in Aari chain stitch.",
+      "steps": [
+        "Draw a petal about 25 mm long on framed cotton. Mark three curved stripes from the base toward the tip, then outline the petal in fine Aari chain stitch.",
+        "Switch to a hand embroidery needle and two strands of floss. At the base of the middle stripe, make a straight stitch about 2 mm long.",
+        "Bring the needle up through the middle of that stitch, between the strands. Take it down about 1 mm beyond the old stitch. Repeat toward the tip, shortening the stitches as the curve tightens.",
+        "Add close rows to fill the middle stripe. Fill the outer two stripes in a contrasting colour, following the curve and stopping just inside the chain outline."
+      ],
+      "exercise": "Stitch two matching petals. Use a light middle stripe in the first and a dark middle stripe in the second. Compare which stripe stands out against your fabric.",
+      "check": "Check that the two colours meet cleanly, with no fabric showing between rows, and that the chain outline lies flat."
+    },
+    {
+      "id": "couched-diamond-lattice",
+      "title": "Couch a diamond lattice inside an Aari frame",
+      "goal": "Lay two sets of diagonal threads and secure their crossings to make an open lattice for a blouse sleeve.",
+      "steps": [
+        "Draw a 30 mm square on framed cotton. Mark diagonal guides about 5 mm apart in both directions to make diamonds. Stitch an Aari chain border around the square.",
+        "With a hand needle, lay a thicker thread along each guide slanting one way. Bring the thread up and take it down just inside the border at each end. Keep it flat and fasten it on the back.",
+        "Lay a second colour along the guides slanting the other way. Keep these threads above the first set at every crossing.",
+        "With fine matching thread, make one small holding stitch across both threads at each crossing. Keep the stitches snug so the diagonals stay straight and the fabric stays flat."
+      ],
+      "exercise": "Make two small lattice swatches. Use matching holding stitches on one and a contrasting colour on the other so the crossings become dots of colour.",
+      "check": "Lightly brush the surface with a fingertip. The crossings should stay in place, and the diamond openings should look even."
     }
   ],
   "ta": [
@@ -567,6 +593,32 @@
       ],
       "exercise": "முதல் வரிசையில் ஐந்து மணிகளும் இரண்டாவது வரிசையில் நான்கு மணிகளும் கொண்ட சிறு பட்டையைத் தையுங்கள். இரண்டாவது வரிசைக்கு வேறு நிறத்தைப் பயன்படுத்தி, அது முதல் வரிசையின் இடைவெளிகளைச் சந்திப்பதைப் பாருங்கள்.",
       "check": "இரண்டாவது வரிசையின் ஒவ்வொரு மணியும் முதல் வரிசையின் ஓர் இடைவெளிக்கு எதிரே இருக்க வேண்டும். மணிகள் தட்டையாகப் படிந்து, இரு சங்கிலிக் கரைகளுக்கும் அருகே சிறு இடைவெளி இருக்கட்டும்."
+    },
+    {
+      "id": "split-stitch-striped-petal",
+      "title": "நூலைப் பிளக்கும் தையலால் இதழில் நிறப்பட்டைகள் அமைத்தல்",
+      "goal": "ஆரி சங்கிலித் தையலால் ஓரமிட்ட ரவிக்கை இதழை, இரு நிற நூல்களால் பிளவுத் தையல் போட்டு நிரப்புங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் சுமார் 25 மி.மீ. நீளமுள்ள இதழை வரையுங்கள். அடியிலிருந்து நுனி வரை மூன்று வளைந்த பட்டைகளைக் குறியுங்கள். இதழின் ஓரத்தில் சிறிய ஆரி சங்கிலித் தையல்கள் போடுங்கள்.",
+        "கைத் தையல் ஊசியில் இரண்டு இழை நூலைக் கோத்துக்கொள்ளுங்கள். நடுப்பட்டையின் அடியில் சுமார் 2 மி.மீ. நீளத்துக்கு ஒரு நேர்த் தையல் போடுங்கள்.",
+        "அந்தத் தையலின் நடுவில் இரண்டு இழைகளுக்கும் இடையே ஊசியை மேலே எடுங்கள். முந்தைய தையலின் முனையிலிருந்து சுமார் 1 மி.மீ. தள்ளி ஊசியைக் கீழே செலுத்துங்கள். நுனி வரை இதேபோல் தையுங்கள். வளைவு அதிகரிக்கும்போது சிறிய தையல்கள் போடுங்கள்.",
+        "நடுப்பட்டையை நெருக்கமான வரிசைகளால் நிரப்புங்கள். இருபுறப் பட்டைகளையும் வேறு நிறத்தில், வளைவுக்கு ஏற்ப நிரப்புங்கள். சங்கிலித் தையல் ஓரத்துக்கு உள்ளேயே நிறுத்துங்கள்."
+      ],
+      "exercise": "ஒரே அளவில் இரண்டு இதழ்களைத் தையுங்கள். முதல் இதழின் நடுப்பட்டைக்கு வெளிர் நிறத்தையும் இரண்டாவதற்கு அடர் நிறத்தையும் பயன்படுத்துங்கள். துணியில் எந்தப் பட்டை தெளிவாகத் தெரிகிறது என்று பாருங்கள்.",
+      "check": "இரு நிறங்களும் சேரும் இடம் சீராகவும், வரிசைகளுக்கு இடையில் துணி தெரியாமலும் இருக்க வேண்டும். சங்கிலித் தையல் ஓரம் தட்டையாக இருக்கட்டும்."
+    },
+    {
+      "id": "couched-diamond-lattice",
+      "title": "ஆரிச் சட்டத்துக்குள் வைர வடிவ நூல் வலை தைத்தல்",
+      "goal": "ரவிக்கைக் கைக்கு இரு திசைகளில் நூலைப் படுக்க வைத்து, அவை சந்திக்கும் இடங்களில் சிறு தையல்களால் பிடித்து வலை வடிவம் அமைக்கவும்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் 30 மி.மீ. பக்க அளவுள்ள சதுரத்தை வரையுங்கள். வைர வடிவங்கள் கிடைக்க இரு திசைகளிலும் சுமார் 5 மி.மீ. இடைவெளியில் சாய்வுக் கோடுகளைக் குறியுங்கள். சதுரத்தைச் சுற்றி ஆரி சங்கிலித் தையல் போடுங்கள்.",
+        "கைத் தையல் ஊசியால் ஒரு திசையில் சாயும் கோடுகளின் மேல் தடிமனான நூலைப் படுக்க வையுங்கள். ஒவ்வொரு கோட்டின் ஒரு முனையில் ஓரத்துக்கு உள்ளே நூலை மேலே எடுத்து, மறு முனையில் கீழே செலுத்துங்கள். நூலைத் தட்டையாக வைத்து, பின்புறத்தில் பிடித்து முடியுங்கள்.",
+        "மறு திசையில் சாயும் கோடுகளின் மேல் வேறு நிற நூலைப் படுக்க வையுங்கள். சந்திக்கும் ஒவ்வொரு இடத்திலும் இரண்டாம் நிற நூல் முதல் நிற நூலின் மேலே இருக்கட்டும்.",
+        "ஒவ்வொரு சந்திப்பிலும் இரு நூல்களையும் சேர்த்துப் பிடிக்க, பொருத்தமான நிறமுள்ள மெல்லிய நூலால் ஒரு சிறு குறுக்குத் தையல் போடுங்கள். சாய்வு நூல்கள் நேராகவும் துணி தட்டையாகவும் இருக்குமளவுக்கு இறுக்குங்கள்."
+      ],
+      "exercise": "இரண்டு சிறிய வலை மாதிரிகளைத் தையுங்கள். ஒன்றில் பிடிப்புத் தையலுக்குப் பொருந்தும் நிறத்தைப் பயன்படுத்துங்கள். மற்றொன்றில் வேறு நிறத்தைப் பயன்படுத்தி, சந்திப்புகளில் நிறப் புள்ளிகள் உருவாக்குங்கள்.",
+      "check": "விரல் நுனியால் மெதுவாகத் தடவிப் பாருங்கள். நூல்கள் சந்திக்கும் இடங்கள் நகரக்கூடாது. வைர வடிவ இடைவெளிகள் சீராக இருக்க வேண்டும்."
     }
   ]
 }
