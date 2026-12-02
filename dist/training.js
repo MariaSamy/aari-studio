@@ -110,6 +110,16 @@ const trainingMedia = {
     video: 'beaded-picot-demo',
     caption: 'trainingCaptionedAnimation',
   },
+  'overcast-eyelet-row': {
+    video: 'overcast-eyelet-row-demo',
+    caption: 'trainingCaptionedAnimation',
+    size: [576, 608],
+  },
+  'french-knot-cluster': {
+    video: 'french-knot-cluster-demo',
+    caption: 'trainingCaptionedAnimation',
+    size: [576, 608],
+  },
 };
 
 function hasTrainingAccess() {
@@ -135,8 +145,10 @@ function buildLessonMedia(lesson, media, t) {
     video.playsInline = true;
     video.preload = media.image ? 'none' : 'metadata';
     if (media.image) video.poster = media.image;
-    video.width = 768;
-    video.height = 432;
+    const [width, height] = media.size ?? [768, 432];
+    video.width = width;
+    video.height = height;
+    if (media.size) video.style.aspectRatio = `${width} / ${height}`;
     video.setAttribute('aria-label', lesson.title);
     const source = document.createElement('source');
     source.src = media.video + '.mp4';
