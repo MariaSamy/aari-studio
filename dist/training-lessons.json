@@ -334,6 +334,32 @@
       ],
       "exercise": "Stitch two six-knot clusters along the curve. Wrap once for each knot in the first cluster and twice in the second. Compare the height and evenness of the dots.",
       "check": "Each knot should sit firmly on the surface without a loose loop. The knots within each cluster should be similar in size."
+    },
+    {
+      "id": "stem-stitch-curling-vine",
+      "title": "Stitch a curling vine with stem stitch",
+      "goal": "Create a smooth, cord-like vine beside an Aari chain border using overlapping hand stitches.",
+      "steps": [
+        "Frame a scrap of cotton and make a 4 cm Aari chain border. Draw a gentle S-shaped vine beside it, leaving at least 5 mm between the lines.",
+        "Thread a hand needle with two strands of floss. Bring it up at the start of the vine, take it down about 4 mm ahead and leave a loose loop on the surface.",
+        "Hold the loose thread on the same side of the drawn line throughout. Bring the needle up halfway along the first stitch, beside the thread, and pull the loop snug.",
+        "Go down another stitch length ahead and come up beside the end of the previous stitch. Repeat, shortening the stitches at the tightest curves. Secure the thread under stitches on the back."
+      ],
+      "exercise": "Stitch two identical vines. Use 4 mm stitches on both gentle curves, then use shorter stitches at the tightest turn of the second vine. Compare how smoothly each follows the guide.",
+      "check": "The overlapping stitches should form an even twist. The vine should follow the pencil line while the cloth stays flat."
+    },
+    {
+      "id": "fly-stitch-fern",
+      "title": "Make a fly-stitch fern beside an Aari edge",
+      "goal": "Use open V-shaped loops and small holding stitches to make a fern-like row beside Aari chain stitch.",
+      "steps": [
+        "On framed cotton, stitch a 4 cm Aari chain edge. Beside it, draw a parallel centre guide for the fern. Mark four pairs of dots across the guide, about 6 mm wide and 8 mm apart along the row.",
+        "With a hand needle and two strands of floss, come up at the left dot of the first pair and go down at the right dot. Leave the thread loose on the surface.",
+        "Bring the needle up inside the loop on the centre guide, 3 mm farther down the row than the two dots. Draw the thread gently into a V and take the needle down about 1 mm beyond its point to hold it.",
+        "Repeat for the other pairs with all V points facing the same way. Use a lighter colour for the final two if you want a graded fern tip. Fasten the threads on the back."
+      ],
+      "exercise": "Make two four-stitch rows. Use 6 mm between the side dots of one row and 4 mm in the other. Compare the two fern shapes and choose a width for a sleeve border.",
+      "check": "The two arms of each V should be even. The small holding stitch should sit on the centre guide, and the fabric should stay smooth."
     }
   ],
   "ta": [
@@ -671,6 +697,32 @@
       ],
       "exercise": "வளைவோரத்தில் தலா ஆறு முடிச்சுகள் கொண்ட இரண்டு கொத்துகளைத் தையுங்கள். முதல் கொத்தில் ஒவ்வொரு முடிச்சுக்கும் நூலை ஒரு முறையும், இரண்டாம் கொத்தில் இரண்டு முறையும் சுற்றுங்கள். புள்ளிகளின் உயரத்தையும் சீர்மையையும் ஒப்பிடுங்கள்.",
       "check": "தளர்ந்த வளையம் இல்லாமல் ஒவ்வொரு முடிச்சும் துணியின் மேல் உறுதியாக அமர வேண்டும். ஒவ்வொரு கொத்திலும் முடிச்சுகள் ஒரே அளவில் இருக்கட்டும்."
+    },
+    {
+      "id": "stem-stitch-curling-vine",
+      "title": "தண்டுத் தையலில் வளைந்த கொடி தைத்தல்",
+      "goal": "ஆரி சங்கிலிக் கரைக்கு அருகில், ஒன்றன்மேல் ஒன்று படியும் கைத் தையல்களால் சரடு போன்ற கொடியை உருவாக்குங்கள்.",
+      "steps": [
+        "பருத்தித் துணியைச் சட்டத்தில் பொருத்தி, 4 செ.மீ. நீளத்துக்கு ஆரி சங்கிலிக் கரை தையுங்கள். இரு கோடுகளுக்கும் குறைந்தது 5 மி.மீ. இடைவெளி விட்டு, அருகில் மென்மையான S வடிவக் கொடியை வரையுங்கள்.",
+        "கைத் தையல் ஊசியில் இரண்டு இழை நூலைக் கோத்துக்கொள்ளுங்கள். கொடியின் தொடக்கத்தில் ஊசியை மேலே எடுத்து, 4 மி.மீ. முன்னால் கீழே செலுத்துங்கள். துணியின் மேல் நூல் வளையத்தைத் தளர்வாக விடுங்கள்.",
+        "தளர்ந்த நூலை எப்போதும் வரைந்த கோட்டின் ஒரே பக்கத்தில் பிடியுங்கள். முதல் தையலின் நடுப்பகுதியில், நூலுக்கு அருகில் ஊசியை மேலே எடுத்து, வளையத்தை மெதுவாக இழுத்து இறுக்குங்கள்.",
+        "அடுத்த தையலின் நீளத்துக்கு முன்னால் ஊசியைக் கீழே செலுத்தி, முந்தைய தையல் முடிந்த இடத்துக்கு அருகில் மேலே எடுங்கள். இறுக்கமான வளைவுகளில் சிறிய தையல்களைப் போடுங்கள். பின்புறத் தையல்களின் அடியில் நூலைப் பிடித்து முடியுங்கள்."
+      ],
+      "exercise": "ஒரே வடிவத்தில் இரண்டு கொடிகளைத் தையுங்கள். மென்மையான வளைவுகளில் 4 மி.மீ. தையல்களைப் பயன்படுத்துங்கள். இரண்டாவது கொடியின் இறுக்கமான வளைவில் சிறிய தையல்களைப் போட்டு, வரைந்த கோட்டில் தையல் எப்படிச் செல்கிறது என்று ஒப்பிடுங்கள்.",
+      "check": "ஒன்றன்மேல் ஒன்று படியும் தையல்கள் சீராக முறுக்கிய சரடு போல் தெரிய வேண்டும். கொடி வரைந்த கோட்டைப் பின்பற்ற வேண்டும். துணி சுருங்காமல் தட்டையாக இருக்கட்டும்."
+    },
+    {
+      "id": "fly-stitch-fern",
+      "title": "ஆரி ஓரத்தருகே ஃப்ளை தையலில் பெரணிச் செடி வடிவம்",
+      "goal": "ஆரி சங்கிலித் தையலுக்கு அருகில், திறந்த V வடிவ வளையங்களையும் சிறிய பிடிப்புத் தையல்களையும் கொண்டு பெரணி இலை போன்ற வரிசையைத் தையுங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் 4 செ.மீ. ஆரி சங்கிலி ஓரம் தையுங்கள். அருகில் அதற்கு இணையாக ஒரு நடுக்கோடு வரையுங்கள். நடுக்கோட்டின் இருபுறமும் 6 மி.மீ. அகலத்தில் தலா இரண்டு புள்ளிகள் கொண்ட நான்கு ஜோடிகளைக் குறியுங்கள். ஜோடிகளுக்கு இடையில் 8 மி.மீ. இடைவெளி விடுங்கள்.",
+        "கைத் தையல் ஊசியில் இரண்டு இழை நூலைக் கோத்துக்கொள்ளுங்கள். முதல் ஜோடியின் இடப்புள்ளியில் ஊசியை மேலே எடுத்து, வலப்புள்ளியில் கீழே செலுத்துங்கள். நூலைத் துணியின் மேல் தளர்வாக விடுங்கள்.",
+        "இரு புள்ளிகளிலிருந்தும் வரிசையின் கீழ்ப்புறம் 3 மி.மீ. தள்ளி, நடுக்கோட்டில் வளையத்துக்குள் ஊசியை மேலே எடுங்கள். நூலை மெதுவாக இழுத்து V வடிவம் செய்யுங்கள். அதன் முனையிலிருந்து சுமார் 1 மி.மீ. தள்ளி ஊசியைக் கீழே செலுத்திப் பிடியுங்கள்.",
+        "எல்லா V முனைகளும் ஒரே திசையில் இருக்குமாறு மீதமுள்ள ஜோடிகளிலும் தையுங்கள். பெரணி நுனியில் நிறம் மெதுவாக மாற, கடைசி இரண்டு தையல்களுக்கு வெளிர் நிற நூலைப் பயன்படுத்தலாம். பின்புறம் நூல்களைப் பிடித்து முடியுங்கள்."
+      ],
+      "exercise": "தலா நான்கு தையல்கள் கொண்ட இரண்டு வரிசைகளைச் செய்யுங்கள். முதல் வரிசையில் பக்கப் புள்ளிகளுக்கு இடையில் 6 மி.மீ. இடைவெளியும், அடுத்ததில் 4 மி.மீ. இடைவெளியும் விடுங்கள். இரு வடிவங்களையும் ஒப்பிட்டு, ரவிக்கைக் கை ஓரத்துக்கு ஓர் அகலத்தைத் தேர்ந்தெடுங்கள்.",
+      "check": "V வடிவத்தின் இரண்டு பக்கங்களும் சமமாக இருக்கட்டும். சிறிய பிடிப்புத் தையல் நடுக்கோட்டில் அமர வேண்டும். துணி சுருங்காமல் இருக்கட்டும்."
     }
   ]
 }
