@@ -438,6 +438,32 @@
       ],
       "exercise": "Fill two matching petals with the same shades. On the second petal, start some dark stitches farther into the light section. Compare the colour transition from arm's length.",
       "check": "The colour should change gradually, with a smooth outline and no loose loops between the shades."
+    },
+    {
+      "id": "detached-woven-picot-aari-leaf",
+      "title": "Weave a raised picot leaf on an Aari stem",
+      "goal": "Weave a small leaf whose tip lifts from the cloth while its base stays attached beside an Aari chain stem.",
+      "steps": [
+        "On framed cotton, stitch a short Aari chain stem. Mark three evenly spaced base points across a 5 mm line beside it. Mark a tip 12 mm above the middle point. Set a straight pin so its exposed shaft crosses the tip mark.",
+        "With a hand needle, bring thread up at the left base point, loop it around the pin at the tip, and go down at the right base point. Come up at the middle base point and loop the thread around the pin once more, leaving the needle on the surface.",
+        "Begin at the tip. Pass the needle over one outer strand, under the centre strand and over the other outer strand. On the return pass, go under the outer strands and over the centre. Repeat towards the base, packing the rows gently.",
+        "At the base, take the needle down on the side where the last pass ends and secure the thread on the back. Slide out the pin and gently lift the woven tip."
+      ],
+      "exercise": "Weave one 8 mm leaf and one 12 mm leaf with the same 5 mm base. Compare their shapes and check that both tips lift while the bases stay firm.",
+      "check": "Each woven row should sit close to the next, with even edges and no loose strands at the base."
+    },
+    {
+      "id": "bead-centred-sequins-aari-border",
+      "title": "Anchor sequins with seed beads along an Aari curve",
+      "goal": "Make a row of separate, bead-centred sequins beside a curved Aari chain border.",
+      "steps": [
+        "Stitch a gentle Aari chain curve on framed cotton. Mark five dots about 10 mm apart along the outside of the curve and about 5 mm from the stitched line.",
+        "Set out five flat 6 mm sequins with centre holes and five seed beads larger than the holes. Thread a fine beading needle and bring it up at the first dot.",
+        "Slide on one sequin, then one seed bead. Hold the bead in place and take the needle back through the sequin's centre hole beside the bead, then down through the fabric. Pull gently to seat the bead on top.",
+        "Repeat at the other four dots, keeping the sequins separate. Weave the thread under back stitches to secure the end."
+      ],
+      "exercise": "Stitch two five-sequin curves. Use matching beads on the first and alternate two colours on the second. Brush each row lightly to check that all five sequins stay flat.",
+      "check": "Each bead should hold its sequin at the centre, with the sequins evenly spaced and the cloth smooth."
     }
   ],
   "ta": [
@@ -879,6 +905,32 @@
       ],
       "exercise": "ஒரே வடிவமுள்ள இரு இதழ்களை ஒரே இரு நிறங்களில் நிரப்புங்கள். இரண்டாவது இதழில் சில அடர் தையல்களை வெளிர் பகுதியின் உள்ளே இன்னும் சற்று உயரத்திலிருந்து தொடங்குங்கள். ஒரு கை நீளத் தூரத்திலிருந்து நிறம் மாறும் விதத்தை ஒப்பிடுங்கள்.",
       "check": "நிறம் படிப்படியாக மாற வேண்டும். ஓரம் சீராகவும், இரு நிறங்களுக்கு இடையில் தளர்ந்த வளையங்கள் இல்லாமலும் இருக்கட்டும்."
+    },
+    {
+      "id": "detached-woven-picot-aari-leaf",
+      "title": "ஆரித் தண்டில் உயர்ந்து நிற்கும் பிக்கோ இலையைப் பின்னுதல்",
+      "goal": "ஆரி சங்கிலித் தண்டின் அருகில் அடிப்பகுதி துணியில் பதிந்தும், நுனி துணியிலிருந்து உயர்ந்தும் இருக்கும் சிறிய இலையைப் பின்னுங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் சிறிய ஆரி சங்கிலித் தண்டைத் தையுங்கள். அருகில் 5 மி.மீ. அகலத்தில் சம இடைவெளியுடன் மூன்று அடிப்புள்ளிகளைக் குறியுங்கள். நடுப்புள்ளிக்கு 12 மி.மீ. மேலே இலை நுனியைக் குறியுங்கள். ஒரு குண்டூசியின் வெளிப்பகுதி நுனிக் குறியைக் கடக்குமாறு பொருத்துங்கள்.",
+        "கைத் தையல் ஊசியால் இடது அடிப்புள்ளியில் நூலை மேலே எடுங்கள். நுனியில் குண்டூசியைச் சுற்றி நூலை வளைத்து, வலது அடிப்புள்ளியில் கீழே செலுத்துங்கள். நடு அடிப்புள்ளியில் மேலே எடுத்து, குண்டூசியை மீண்டும் ஒரு முறை சுற்றுங்கள். தையல் ஊசி துணிக்கு மேலேயே இருக்கட்டும்.",
+        "நுனியில் தொடங்குங்கள். ஓர நூலுக்கு மேலே, நடு நூலுக்குக் கீழே, மறு ஓர நூலுக்கு மேலே ஊசியைச் செலுத்துங்கள். திரும்பும்போது இரு ஓர நூல்களுக்கும் கீழேயும், நடு நூலுக்கு மேலேயும் செலுத்துங்கள். வரிசைகளை மெதுவாக நெருக்கி, அடிப்பகுதி வரை பின்னுங்கள்.",
+        "கடைசி வரிசை முடியும் பக்கத்தில் ஊசியைத் துணிக்குக் கீழே செலுத்தி, பின்புறம் நூலைப் பிடித்து முடியுங்கள். குண்டூசியை மெதுவாக எடுத்து, பின்னிய நுனியை உயர்த்துங்கள்."
+      ],
+      "exercise": "5 மி.மீ. அகலமுள்ள ஒரே அளவு அடிப்பகுதியுடன் 8 மி.மீ. நீளத்தில் ஓர் இலையும் 12 மி.மீ. நீளத்தில் ஓர் இலையும் பின்னுங்கள். வடிவங்களை ஒப்பிட்டு, இரு இலைகளின் அடியும் உறுதியாகவும் நுனி உயர்ந்தும் இருக்கிறதா என்று பாருங்கள்.",
+      "check": "பின்னிய வரிசைகள் நெருக்கமாகவும், ஓரங்கள் சீராகவும் இருக்கட்டும். அடிப்பகுதியில் நூல் தளரக் கூடாது."
+    },
+    {
+      "id": "bead-centred-sequins-aari-border",
+      "title": "ஆரி வளைவில் சிறு மணிகளால் ஜிகினாக்களைப் பொருத்துதல்",
+      "goal": "ஆரி சங்கிலி வளைவின் அருகில், நடுவில் சிறு மணி கொண்ட தனித்தனி ஜிகினாக்களை வரிசையாகத் தையுங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் மென்மையான வளைவை ஆரி சங்கிலித் தையலால் தையுங்கள். வளைவுக்கு வெளியே, தையல் கோட்டிலிருந்து சுமார் 5 மி.மீ. தள்ளி, ஒன்றுக்கொன்று 10 மி.மீ. இடைவெளியில் ஐந்து புள்ளிகளைக் குறியுங்கள்.",
+        "நடுத் துளை உள்ள 6 மி.மீ. அளவுடைய ஐந்து தட்டையான ஜிகினாக்களையும், துளைகளைவிடப் பெரிய ஐந்து சிறு மணிகளையும் எடுத்துக்கொள்ளுங்கள். மெல்லிய மணி ஊசியில் நூலைக் கோத்து, முதல் புள்ளியில் மேலே எடுங்கள்.",
+        "முதலில் ஒரு ஜிகினாவையும், பின்னர் ஒரு சிறு மணியையும் நூலில் கோத்துக்கொள்ளுங்கள். மணியைப் பிடித்தபடி, அதன் அருகில் ஜிகினாவின் அதே நடுத் துளை வழியாக ஊசியைத் துணிக்குக் கீழே செலுத்துங்கள். மணி மேலே அமருமாறு நூலை மெதுவாக இழுங்கள்.",
+        "மற்ற நான்கு புள்ளிகளிலும் இதேபோல் தையுங்கள். ஜிகினாக்கள் தனித்தனியாக இருக்கட்டும். துணியின் பின்புறத் தையல்களுக்கு அடியில் நூலைக் கோத்து முடியுங்கள்."
+      ],
+      "exercise": "தலா ஐந்து ஜிகினாக்கள் கொண்ட இரண்டு வளைவுகளைத் தையுங்கள். முதலில் பொருத்தமான ஒரே நிற மணிகளையும், இரண்டாவதில் இரண்டு நிற மணிகளை மாறி மாறியும் பயன்படுத்துங்கள். விரலால் மெதுவாகத் தடவி, ஐந்து ஜிகினாக்களும் தட்டையாக அமர்ந்திருக்கிறதா என்று பாருங்கள்.",
+      "check": "ஒவ்வொரு மணியும் ஜிகினாவை நடுவில் உறுதியாகப் பிடிக்க வேண்டும். ஜிகினாக்களின் இடைவெளி சீராகவும், துணி சுருங்காமலும் இருக்கட்டும்."
     }
   ]
 }
