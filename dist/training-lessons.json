@@ -464,6 +464,32 @@
       ],
       "exercise": "Stitch two five-sequin curves. Use matching beads on the first and alternate two colours on the second. Brush each row lightly to check that all five sequins stay flat.",
       "check": "Each bead should hold its sequin at the centre, with the sequins evenly spaced and the cloth smooth."
+    },
+    {
+      "id": "ribbon-stitch-aari-flower",
+      "title": "Curl silk-ribbon petals on an Aari stem",
+      "goal": "Make a three-petal flower with soft curled tips above a chain-stitched stem.",
+      "steps": [
+        "On framed cotton, stitch a short Aari chain stem. Above it, mark three petals that fan out from the stem tip. Leave a little space between their bases and mark each petal tip about 10 mm away.",
+        "Thread a sharp, wide-eyed chenille needle with 4 mm silk ribbon. Secure the ribbon tail with a few small sewing stitches on the back. Bring the ribbon up at one petal base and smooth it flat towards the tip mark.",
+        "Pierce the middle of the ribbon at the tip mark and push the needle through the fabric there. Pull slowly from the back until the ribbon tip begins to curl.",
+        "Stitch the other petals the same way. Keep the ribbon broad across each petal. Secure the tail on the back with small sewing stitches."
+      ],
+      "exercise": "Stitch two three-petal flowers. Pierce the ribbon in the middle for the first flower and slightly off-centre for the second. Compare the direction of the curls.",
+      "check": "The petals should retain their width and have softly curled tips. Check that the fabric lies flat around the stem."
+    },
+    {
+      "id": "counted-cross-stitch-aari-diamond",
+      "title": "Stitch a counted cross-stitch diamond inside an Aari frame",
+      "goal": "Build a centred diamond with five rows of crosses inside a square Aari chain border.",
+      "steps": [
+        "Frame an evenweave cotton swatch. Mark a centred grid of five squares across and five down, with two fabric threads per square in each direction. Stitch a square Aari chain border around it, leaving a two-square gap.",
+        "Thread a hand needle with two strands of floss. In the middle square of the top row, stitch from bottom left to top right, then bottom right to top left to make a cross.",
+        "Stitch the next row across its three middle squares, then stitch all five squares of the centre row. On each cross, let the top diagonal run from bottom right to top left.",
+        "Stitch three centred crosses in the fourth row and one in the last row. Secure the thread on the back and check the spacing between the diamond and the frame."
+      ],
+      "exercise": "Stitch two diamonds using the same 1–3–5–3–1 pattern. Work one in a single colour and use a second colour for the middle row of the other. Compare the emphasis each centre row gives the design.",
+      "check": "The diamond should have 13 crosses, with matching sides and a consistent top diagonal throughout."
     }
   ],
   "ta": [
@@ -931,6 +957,32 @@
       ],
       "exercise": "தலா ஐந்து ஜிகினாக்கள் கொண்ட இரண்டு வளைவுகளைத் தையுங்கள். முதலில் பொருத்தமான ஒரே நிற மணிகளையும், இரண்டாவதில் இரண்டு நிற மணிகளை மாறி மாறியும் பயன்படுத்துங்கள். விரலால் மெதுவாகத் தடவி, ஐந்து ஜிகினாக்களும் தட்டையாக அமர்ந்திருக்கிறதா என்று பாருங்கள்.",
       "check": "ஒவ்வொரு மணியும் ஜிகினாவை நடுவில் உறுதியாகப் பிடிக்க வேண்டும். ஜிகினாக்களின் இடைவெளி சீராகவும், துணி சுருங்காமலும் இருக்கட்டும்."
+    },
+    {
+      "id": "ribbon-stitch-aari-flower",
+      "title": "ஆரித் தண்டில் பட்டுநாடா இதழ்களைச் சுருட்டித் தைத்தல்",
+      "goal": "ஆரி சங்கிலித் தண்டுக்கு மேலே, மென்மையாகச் சுருண்ட நுனிகளுடன் மூன்று இதழ்கள் கொண்ட பூவைத் தையுங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் சிறிய ஆரி சங்கிலித் தண்டைத் தையுங்கள். தண்டின் நுனியிலிருந்து விரியும் மூன்று இதழ்களைக் குறியுங்கள். இதழ்களின் அடிகளுக்கு இடையில் சிறிது இடைவெளி விட்டு, அடியிலிருந்து சுமார் 10 மி.மீ. தள்ளி ஒவ்வொரு நுனியையும் குறியுங்கள்.",
+        "பெரிய கண் கொண்ட கூர்மையான செனில் ஊசியில் 4 மி.மீ. அகலப் பட்டுநாடாவைக் கோத்துக்கொள்ளுங்கள். நாடாவின் முனையைப் பின்புறத்தில் சில சிறு தையல்களால் பிடியுங்கள். ஓர் இதழின் அடியில் நாடாவை மேலே எடுத்து, நுனிக் குறி வரை தட்டையாகப் படிய வையுங்கள்.",
+        "நுனிக் குறியில் நாடாவின் நடுவில் ஊசியைக் குத்தி, அதே இடத்தில் துணி வழியாகக் கீழே செலுத்துங்கள். நாடாவின் நுனி சுருளத் தொடங்கும் வரை பின்புறத்திலிருந்து மெதுவாக இழுங்கள்.",
+        "மற்ற இதழ்களையும் இதேபோல் தையுங்கள். ஒவ்வொரு இதழிலும் நாடா அகலமாக இருக்கட்டும். நாடாவின் முடிவைப் பின்புறத்தில் சிறு தையல்களால் பிடியுங்கள்."
+      ],
+      "exercise": "தலா மூன்று இதழ்கள் கொண்ட இரண்டு பூக்களைத் தையுங்கள். முதலில் நாடாவின் நடுவிலும், இரண்டாவதில் நடுவிலிருந்து சற்றுத் தள்ளியும் ஊசியைக் குத்துங்கள். இதழ்கள் எந்தத் திசையில் சுருள்கின்றன என்று ஒப்பிடுங்கள்.",
+      "check": "இதழ்கள் அகலமாகவும் நுனிகள் மென்மையாகச் சுருண்டும் இருக்கட்டும். தண்டைச் சுற்றித் துணி தட்டையாக இருக்கிறதா என்று பாருங்கள்."
+    },
+    {
+      "id": "counted-cross-stitch-aari-diamond",
+      "title": "ஆரி ஓரத்துக்குள் நூல்களை எண்ணிக் குறுக்குத் தையலில் வைரம் அமைத்தல்",
+      "goal": "சதுர ஆரி சங்கிலி ஓரத்துக்குள் ஐந்து வரிசைக் குறுக்குத் தையல்களால் நடுவில் ஒரு வைர வடிவத்தை அமைக்குங்கள்.",
+      "steps": [
+        "சம நெசவுள்ள பருத்தித் துணியைச் சட்டத்தில் பொருத்துங்கள். நடுவில் அகலத்திலும் உயரத்திலும் தலா ஐந்து சிறு கட்டங்களைக் குறியுங்கள். ஒவ்வொரு சிறு கட்டத்துக்கும் இரு திசைகளிலும் தலா இரண்டு துணி நூல்களை எண்ணுங்கள். இரண்டு கட்ட இடைவெளி விட்டு, சுற்றிலும் சதுரமாக ஆரி சங்கிலி ஓரம் தையுங்கள்.",
+        "கை ஊசியில் இரண்டு இழை நூலைக் கோத்துக்கொள்ளுங்கள். மேல் வரிசையின் நடுக் கட்டத்தில் கீழ் இடமிருந்து மேல் வலம் வரை ஒரு சாய்வுத் தையல் போடுங்கள். பின் கீழ் வலமிருந்து மேல் இடம் வரை தைத்துக் குறுக்கை முடிக்குங்கள்.",
+        "அடுத்த வரிசையின் நடுவில் மூன்று கட்டங்களிலும், நடு வரிசையில் ஐந்து கட்டங்களிலும் தையுங்கள். ஒவ்வொரு குறுக்கிலும் மேலே படியும் சாய்வுத் தையல் கீழ் வலமிருந்து மேல் இடம் வரை செல்லட்டும்.",
+        "நான்காம் வரிசையின் நடுவில் மூன்று குறுக்குகளையும், கடைசி வரிசையின் நடுவில் ஒரு குறுக்கையும் தையுங்கள். பின்புறத்தில் நூலைப் பிடித்து, வைரத்துக்கும் ஆரி ஓரத்துக்கும் உள்ள இடைவெளியைப் பாருங்கள்."
+      ],
+      "exercise": "1–3–5–3–1 என்ற வரிசையில் இரண்டு வைரங்களைத் தையுங்கள். ஒன்றை ஒரே நிறத்தில் தையுங்கள். மற்றொன்றின் நடு வரிசைக்கு மட்டும் வேறு நிறம் பயன்படுத்துங்கள். இரு வடிவங்களிலும் நடு வரிசை எப்படித் தெரிகிறது என்று ஒப்பிடுங்கள்.",
+      "check": "வைரத்தில் மொத்தம் 13 குறுக்குகள் இருக்க வேண்டும். இரு பக்கங்களும் சமமாகவும், மேலே படியும் சாய்வுத் தையல்கள் ஒரே திசையிலும் இருக்கட்டும்."
     }
   ]
 }
