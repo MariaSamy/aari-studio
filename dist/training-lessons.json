@@ -490,6 +490,32 @@
       ],
       "exercise": "Stitch two diamonds using the same 1–3–5–3–1 pattern. Work one in a single colour and use a second colour for the middle row of the other. Compare the emphasis each centre row gives the design.",
       "check": "The diamond should have 13 crosses, with matching sides and a consistent top diagonal throughout."
+    },
+    {
+      "id": "two-colour-chain-block-border",
+      "title": "Switch colours in a continuous Aari chain border",
+      "goal": "Link two colours in one chain while keeping the loops even at each change.",
+      "steps": [
+        "On framed cotton, draw a 36 mm line and mark it every 2 mm. Set out two threads of the same thickness in contrasting colours.",
+        "Anchor colour A on the back. With the hook above and thread below, bring up a starting loop and make three chain stitches along the marks.",
+        "Keep the last loop on the hook and set colour A aside. Secure the tail of colour B on the back. At the next mark, catch colour B below the fabric and draw it through the loop of colour A. Make two more stitches in B.",
+        "Continue in groups of three. Leave the inactive thread relaxed on the back between changes and pick up only the working colour. Anchor the final loop with a tiny stitch and secure both tails."
+      ],
+      "exercise": "Make one row that changes colour every three stitches and another that changes every two. Compare the pattern and check both backs for thread pulled too tight.",
+      "check": "Every colour change should stay linked. Look for even loop widths and fabric that stays flat when taken off the frame."
+    },
+    {
+      "id": "open-cretan-aari-fan",
+      "title": "Fill an Aari fan with open Cretan stitch",
+      "goal": "Work alternating loops inside a fan whose sides widen away from the narrow end.",
+      "steps": [
+        "Draw a fan on framed cotton, 22 mm tall, about 8 mm wide at the narrow end and 16 mm at the rounded end. Outline it in Aari chain stitch. Draw two inner guide lines 3 mm apart down the centre.",
+        "With a hand needle, come up just inside the left outline near the narrow end. Go down just inside the right outline at the same level. Leave a loop and bring the needle up through it on the right inner guide, a little farther towards the rounded end.",
+        "Draw the loop snug. Take the needle down just inside the left outline a little farther along the fan. Leave another loop and come up inside it on the left inner guide, slightly farther along again.",
+        "Repeat left and right, letting the stitches reach farther out as the fan widens. Stop inside the rounded edge, tack the last loop down and fasten the thread on the back."
+      ],
+      "exercise": "Stitch two fans. On the second, mark the inner guides 5 mm apart. Compare the width of the central zigzag and the open spaces on either side.",
+      "check": "The loops should meet in a steady zigzag between the inner guides. The Aari outline should keep its shape."
     }
   ],
   "ta": [
@@ -983,6 +1009,32 @@
       ],
       "exercise": "1–3–5–3–1 என்ற வரிசையில் இரண்டு வைரங்களைத் தையுங்கள். ஒன்றை ஒரே நிறத்தில் தையுங்கள். மற்றொன்றின் நடு வரிசைக்கு மட்டும் வேறு நிறம் பயன்படுத்துங்கள். இரு வடிவங்களிலும் நடு வரிசை எப்படித் தெரிகிறது என்று ஒப்பிடுங்கள்.",
       "check": "வைரத்தில் மொத்தம் 13 குறுக்குகள் இருக்க வேண்டும். இரு பக்கங்களும் சமமாகவும், மேலே படியும் சாய்வுத் தையல்கள் ஒரே திசையிலும் இருக்கட்டும்."
+    },
+    {
+      "id": "two-colour-chain-block-border",
+      "title": "தொடர்ச்சியான ஆரி சங்கிலி ஓரத்தில் நிறம் மாற்றுதல்",
+      "goal": "ஒரே சங்கிலியில் இரண்டு நிறங்களை இணைத்து, நிறம் மாறும் இடங்களிலும் வளையங்களைச் சீராக வையுங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் 36 மி.மீ. நீளக் கோடு வரைந்து, ஒவ்வொரு 2 மி.மீ. இடத்திலும் குறியிடுங்கள். ஒரே தடிமனுள்ள இரு மாறுபட்ட நிற நூல்களை எடுத்துக்கொள்ளுங்கள்.",
+        "முதல் நிற நூலைப் பின்புறத்தில் பிடியுங்கள். ஆரி ஊசியை மேலேயும் நூலைக் கீழேயும் வைத்து ஒரு தொடக்க வளையத்தை மேலே எடுங்கள். குறிகளைப் பின்பற்றி மூன்று சங்கிலித் தையல்கள் போடுங்கள்.",
+        "கடைசி வளையத்தை ஊசியில் வைத்தபடி முதல் நிற நூலை ஒதுக்குங்கள். இரண்டாம் நிற நூலின் முனையைப் பின்புறத்தில் பிடியுங்கள். அடுத்த குறியில் அந்த நூலைக் கீழிருந்து பிடித்து, முதல் நிற வளையத்தின் வழியாக மேலே இழுங்கள். இரண்டாம் நிறத்தில் மேலும் இரண்டு தையல்கள் போடுங்கள்.",
+        "மூன்று தையல்களுக்கு ஒருமுறை நிறம் மாற்றித் தொடருங்கள். பயன்படுத்தாத நூலைப் பின்புறத்தில் இழுக்காமல் விடுங்கள். தைக்கும் நிற நூலை மட்டும் ஊசியில் பிடியுங்கள். கடைசி வளையத்தைச் சிறு தையலால் பிடித்து, இரு நூல் முனைகளையும் பின்புறத்தில் பிடியுங்கள்."
+      ],
+      "exercise": "ஒரு வரிசையில் மூன்று தையல்களுக்கு ஒருமுறையும், மற்றொரு வரிசையில் இரண்டு தையல்களுக்கு ஒருமுறையும் நிறத்தை மாற்றுங்கள். இரு வடிவங்களையும் ஒப்பிட்டு, பின்புற நூல் அதிகமாக இழுக்கப்பட்டுள்ளதா என்று பாருங்கள்.",
+      "check": "நிறம் மாறும் இடங்களில் வளையங்கள் இணைந்திருக்க வேண்டும். வளையங்களின் அகலம் சீராக உள்ளதா என்றும், சட்டத்திலிருந்து எடுத்த பிறகு துணி தட்டையாக உள்ளதா என்றும் பாருங்கள்."
+    },
+    {
+      "id": "open-cretan-aari-fan",
+      "title": "ஆரி விசிறி வடிவத்தைத் திறந்த கிரீட்டன் தையலால் நிரப்புதல்",
+      "goal": "குறுகிய அடியிலிருந்து அகன்று செல்லும் விசிறிக்குள், இடமும் வலமுமாக மாறி வளையத் தையல்கள் போடுங்கள்.",
+      "steps": [
+        "சட்டத்தில் பொருத்திய பருத்தித் துணியில் 22 மி.மீ. உயரமுள்ள விசிறியை வரையுங்கள். குறுகிய பகுதி 8 மி.மீ. அகலத்திலும் வட்டமான பகுதி 16 மி.மீ. அகலத்திலும் இருக்கட்டும். ஆரி சங்கிலித் தையலால் ஓரமிடுங்கள். நடுவில் 3 மி.மீ. இடைவெளியில் இரண்டு வழிகாட்டுக் கோடுகளை வரையுங்கள்.",
+        "குறுகிய பகுதிக்கு அருகில் இடது ஓரத்துக்குச் சற்று உள்ளே கை ஊசியை மேலே எடுங்கள். அதே மட்டத்தில் வலது ஓரத்துக்குச் சற்று உள்ளே ஊசியைக் கீழே செலுத்துங்கள். நூல் வளையத்தை விட்டு, வட்டமான பகுதியை நோக்கிச் சற்று முன்னால் வலது உள்கோட்டில் வளையத்துக்குள் ஊசியை மேலே எடுங்கள்.",
+        "வளையத்தை மெதுவாக இழுத்து அமர்த்துங்கள். அடுத்து சற்று முன்னேறி இடது ஓரத்தில் ஊசியைக் கீழே செலுத்துங்கள். ஒரு வளையத்தை விட்டு, அதிலிருந்து சற்று முன்னால் இடது உள்கோட்டில் வளையத்துக்குள் ஊசியை மேலே எடுங்கள்.",
+        "இடமும் வலமுமாக மாறித் தொடருங்கள். விசிறி அகலமாகும்போது, தையல்களை ஓரங்கள் வரை நீட்டுங்கள். வட்ட ஓரத்துக்கு உள்ளேயே நிறுத்தி, கடைசி வளையத்தைப் பிடித்து, பின்புறத்தில் நூலைப் பிடித்து முடியுங்கள்."
+      ],
+      "exercise": "இரண்டு விசிறிகளைத் தையுங்கள். இரண்டாவது விசிறியின் உள்கோடுகளை 5 மி.மீ. இடைவெளியில் வரையுங்கள். நடுச் சாய்வுக் கோட்டின் அகலத்தையும் இருபுறத் திறந்த இடத்தையும் ஒப்பிடுங்கள்.",
+      "check": "இரு உள்கோடுகளுக்கு இடையில் வளையங்கள் சீரான சாய்வு வரிசையாக இணையட்டும். ஆரி ஓரம் வடிவம் மாறாமல் இருக்கட்டும்."
     }
   ]
 }
